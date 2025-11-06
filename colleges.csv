@@ -1,0 +1,10 @@
+Institute,Quota,Gender,Year,Academic_Program_Name,Closing_Rank,Opening_Rank,Seat_Type,Seats_left
+IIT Bombay,OBC,ALL,2025,Electrical Engineering,1000,501,OBC,3
+IIT Kanpur,GEN,ALL,2025,Mechanical Engineering,800,1,OPEN,4
+NIT Trichy,GEN,ALL,2025,Civil Engineering,1200,1,OPEN,5
+NIT Warangal,SC,ALL,2025,Electronics,2000,1001,SC,2
+IIT Madras,GEN,ALL,2025,CSE,600,1,OPEN,4
+IIT Kharagpur,OBC,ALL,2025,Information Technology,900,1,OBC,3
+NIT Surathkal,GEN,ALL,2025,EEE,1500,500,OPEN,4
+IIT Guwahati,ST,ALL,2025,Aerospace,2500,1501,ST,2
+IIT Hyderabad,GEN,ALL,2025,AI & ML,700,1,OPEN,3
